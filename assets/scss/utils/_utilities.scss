@@ -1,0 +1,54 @@
+$utilities: map-merge(
+  $utilities,
+  (
+    "font-size": map-merge(
+      map-get($utilities, "font-size"),
+      ( responsive: true ),
+    ),
+  )
+);
+
+.px-20 {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+@media (min-width: 768px) {
+  .px-md-20 {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+
+
+.btn-bottom {
+  display: flex;
+  align-items: center;  
+}
+
+
+@media (min-width: 768px) {
+  .btn {
+    font-size: 1rem;
+  }
+}
+
+.m0auto {
+  margin: 0 auto;
+}
+
+
+.fs-14 {
+  font-size: $font-size-sm;
+}
+
+.fs-20 {
+  font-size: $font-size-lg;
+}
+
+@media (min-width: 768px) {
+  .fs-md-20 {
+    font-size: $font-size-lg;
+  }
+}

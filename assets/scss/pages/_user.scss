@@ -1,0 +1,82 @@
+.nav-btn-bg {
+    .nav-link {
+        background-color: $white;
+    }
+}
+
+.nav-link.link-fs {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  .nav-link.link-fs {
+    font-size: 16px;
+  }
+
+  .px-md-20 {
+    padding-left: 20px;
+    padding-right: 20px;    
+  }
+}
+
+.modal-header {
+    padding-top: 1.125rem;
+    padding-bottom: 1.125rem;
+}
+
+
+@media (min-width: 768px) {
+  .nav-link.link-fs {
+    font-size: 16px;
+  }
+}
+
+
+@media (min-width: 768px) {
+    .btn-filter {
+        border: 1px solid $natural-85;
+        &:hover {
+            border: 1px solid $natural-85;       
+        }        
+    }
+}
+
+.py-10 {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.table-cell-py-sm {
+    padding-top: 11.5px;
+    padding-bottom: 11.5px;
+}
+
+
+
+.side-width {
+    width: 300px;
+}
+
+.side .badge {
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+
+.form-check .form-check-input {
+    border: 1px solid #4A69E8;
+    box-shadow: 0 0 0 rgba(255, 255, 255, 0); 
+}
+
+.form-check-label.text-14 {
+    font-size: 14px;
+}
+
+.form-check-input {
+    width: 20px;
+    height: 20px;
+}
+
+.form-floating .form-control {
+    border-radius: 8px;
+}

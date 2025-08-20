@@ -1,0 +1,30 @@
+.user-img {
+  width: 44px;
+}
+
+.navbar-brand {
+  img {
+    width: 92px;
+  }
+}
+
+@media (min-width: 768px) {
+  .navbar-brand {
+    img {
+      width: 124px;
+    }
+  }
+}
+
+.nav-center {
+  border: none;
+}
+
+.navbar-toggler.navbar-sm {
+  border: none;
+}
+
+.navbar-toggler-icon.icon-sm {
+  width: 24px;
+  padding: 10px;
+} 
